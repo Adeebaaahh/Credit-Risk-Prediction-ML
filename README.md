@@ -7,6 +7,10 @@ This project uses Machine Learning (Random Forest) to predict the likelihood of 
 - Model training using Scikit-Learn.
 - Feature Importance analysis (identifying key risk factors).
 
+Model Performance:
+Accuracy: 81.6%
+Precision/Recall: Balanced to ensure high-risk defaults are captured effectively.
+
 ## Results
 - Accuracy: [Insert your accuracy]%
 - Key Predictor: Payment Status (PAY_1)
