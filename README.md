@@ -1,1 +1,13 @@
-# Credit-Risk-Prediction-ML
+# Credit Risk Prediction Model 
+This project uses Machine Learning (Random Forest) to predict the likelihood of credit card default using a dataset of 30,000 clients.
+
+## Key Features
+- Data cleaning and preprocessing using Pandas.
+- Exploratory Data Analysis (EDA) with Seaborn.
+- Model training using Scikit-Learn.
+- Feature Importance analysis (identifying key risk factors).
+
+## Results
+- Accuracy: [Insert your accuracy]%
+- Key Predictor: Payment Status (PAY_1)
+- <img width="879" height="547" alt="image" src="https://github.com/user-attachments/assets/f5c0cbde-822e-4239-8e30-c9df55756bea" />
